@@ -17,7 +17,7 @@ html, body {
    --darkText: #1F2937;
    --softText: #4B5563;
 
-   --overlayColor: rgba(11, 31, 91, 0.78);
+   --overlayColor: rgba(11, 31, 91, 0.25);
 
    --rem2: 2rem; 
    --rem1-3: 1.3rem;
@@ -64,9 +64,10 @@ p{
    min-height: 100vh;
    display: flex;
    flex-direction: column;
-   background: url(../img/building-3.jpg) fixed no-repeat;
    background-position: center;
    background-size: cover;
+   background-attachment: fixed;
+   transition: background-image 1s ease-in-out;
 }
 
 .coverDiv .mainHeader{
@@ -75,7 +76,7 @@ p{
    display: flex;
    justify-content: space-between;
    align-items: center;
-   background-color: rgba(11, 31, 91, 0.9);
+   background-color: rgba(1, 18, 65, 0.9);
    padding-inline: max(5%, 50px);
    padding-top: 10px;
 }
@@ -318,6 +319,21 @@ p{
    border-radius: 10px;
    margin: 1.66%;
    transition: 0.5s;
+}
+
+.divTwo .firstSec .courseSec:nth-child(1){
+   border-left: 5px solid var(--yellow);
+   background-color: rgba(250, 204, 21, 0.06);
+}
+
+.divTwo .firstSec .courseSec:nth-child(2){
+   border-left: 5px solid var(--skyBlue);
+   background-color: rgba(56, 189, 248, 0.06);
+}
+
+.divTwo .firstSec .courseSec:nth-child(3){
+   border-left: 5px solid var(--navyBlue);
+   background-color: rgba(11, 31, 91, 0.06);
 }
 
 .divTwo .firstSec .courseSec:hover{
@@ -588,8 +604,7 @@ p{
 .divSix{
    width: 100%;
    min-height: 400px;
-   background: url(../img/overlay.jpg) fixed no-repeat;
-   background-size: cover;
+   background-color: var(--navyBlue);
 }
 
 .divSix .overlay{
@@ -600,7 +615,7 @@ p{
    align-items: center;
    flex-direction: column;
    padding-block: 50px;
-   background: linear-gradient(20deg, rgba(255, 0, 0, 0.6) , rgba(0, 0, 255, 0.6));
+   background: linear-gradient( rgba(11, 31, 91, 0.35));
 }
 
 .divSix .overlay .mainSec{
@@ -707,7 +722,7 @@ p{
    justify-content: center;
    align-items: center;
    margin-inline: 10px;
-   color: gray;
+   color: white;
    text-decoration: none;
    transition: 0.5s;
 }
@@ -945,3 +960,241 @@ footer {
     color: #f9a825;
 }
 
+/* ===== FACILITIES CAROUSEL ===== */
+.facilitiesCarousel {
+   position: relative;
+   width: 85%;
+   margin: 40px auto 0;
+   border-radius: 14px;
+   overflow: hidden;
+   box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.facilitySlide {
+   display: none;
+   position: relative;
+   width: 100%;
+}
+
+.facilitySlide.active {
+   display: block;
+}
+
+.facilitySlide img {
+   width: 100%;
+   height: 500px;
+   object-fit: cover;
+   display: block;
+}
+
+.facilityCaption {
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   width: 100%;
+   background: linear-gradient(transparent, rgba(11, 31, 91, 0.85));
+   color: white;
+   padding: 30px 40px;
+}
+
+.facilityCaption h3 {
+   font-size: 1.6rem;
+   margin-bottom: 8px;
+   color: var(--yellow);
+}
+
+.facilityCaption p {
+   font-size: 1rem;
+   color: white;
+   max-width: 700px;
+}
+
+/* Arrows */
+.facilityArrow {
+   position: absolute;
+   top: 50%;
+   transform: translateY(-50%);
+   background-color: rgba(11, 31, 91, 0.7);
+   color: white;
+   border: none;
+   padding: 14px 18px;
+   font-size: 1.2rem;
+   cursor: pointer;
+   border-radius: 50%;
+   transition: 0.3s;
+   z-index: 10;
+}
+
+.facilityArrow:hover {
+   background-color: var(--yellow);
+   color: var(--navyBlue);
+}
+
+.leftArrow { left: 15px; }
+.rightArrow { right: 15px; }
+
+/* Dots */
+.facilityDots {
+   position: absolute;
+   bottom: 15px;
+   right: 20px;
+   display: flex;
+   gap: 8px;
+}
+
+.facilityDot {
+   width: 10px;
+   height: 10px;
+   background-color: rgba(255,255,255,0.5);
+   border-radius: 50%;
+   cursor: pointer;
+   transition: 0.3s;
+}
+
+.facilityDot.active {
+   background-color: var(--yellow);
+   transform: scale(1.3);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+   .facilitySlide img {
+      height: 300px;
+   }
+
+   .facilityCaption {
+      padding: 20px;
+   }
+
+   .facilityCaption h3 {
+      font-size: 1.2rem;
+   }
+
+   .facilityCaption p {
+      font-size: 0.85rem;
+   }
+}
+
+/* ===== ACHIEVEMENTS SLIDER ===== */
+.achievementCard {
+   padding-top: 0 !important;
+   overflow: hidden !important;
+}
+
+.achieveSlider {
+   position: relative;
+   width: 100%;
+   height: 220px;
+   border-radius: 10px 10px 0 0;
+   overflow: hidden;
+   margin-bottom: 15px;
+}
+
+.achieveSlide {
+   display: none;
+   width: 100%;
+   height: 100%;
+}
+
+.achieveSlide.active {
+   display: block;
+}
+
+.achieveSlide img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+
+/* Arrows */
+.achieveArrow {
+   position: absolute;
+   top: 50%;
+   transform: translateY(-50%);
+   background-color: rgba(11, 31, 91, 0.6);
+   color: white;
+   border: none;
+   padding: 8px 12px;
+   font-size: 0.9rem;
+   cursor: pointer;
+   border-radius: 50%;
+   transition: 0.3s;
+   z-index: 10;
+}
+
+.achieveArrow:hover {
+   background-color: var(--yellow);
+   color: var(--navyBlue);
+}
+
+.leftBtn { left: 8px; }
+.rightBtn { right: 8px; }
+
+/* Dots */
+.achieveDots {
+   position: absolute;
+   bottom: 8px;
+   left: 50%;
+   transform: translateX(-50%);
+   display: flex;
+   gap: 6px;
+}
+
+.achieveDot {
+   width: 8px;
+   height: 8px;
+   background-color: rgba(255,255,255,0.5);
+   border-radius: 50%;
+   transition: 0.3s;
+}
+
+.achieveDot.active {
+   background-color: var(--yellow);
+   transform: scale(1.3);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+   .achieveSlider {
+      height: 180px;
+   }
+}
+
+/* ===== SLOGAN ===== */
+.sloganDiv {
+   width: 100%;
+   padding: 30px 20px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: var(--navyBlue);
+}
+
+.sloganText {
+   font-size: 3rem;
+   font-weight: 900;
+   color: var(--yellow);
+   text-align: center;
+   text-transform: uppercase;
+   letter-spacing: 8px;
+   font-family: 'Georgia', serif;
+   position: relative;
+}
+
+.sloganText::after {
+   content: "";
+   display: block;
+   width: 80px;
+   height: 4px;
+   background-color: var(--skyBlue);
+   margin: 15px auto 0;
+   border-radius: 2px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+   .sloganText {
+      font-size: 2rem;
+      letter-spacing: 4px;
+   }
+}
