@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now | Sawa Excellent Education Centre</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #0a3d62;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #0a3d62;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #0a3d62;
+            color: white;
+            padding: 12px;
+            border: none;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #07406b;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Apply Now</h1>
+    <p>Sawa Excellent Education Centre</p>
+</header>
+
+<div class="container">
+
+    <h2>Application Instructions</h2>
+    <p>Please prepare the following documents in soft copy to upload with your application and hard copy for your file at the school.</p>
+
+    <h3>Step 1: Pre-Admission Documents</h3>
+
+    <ul>
+        <li>Copy of Immunization Certificate – Reception to Preschool only</li>
+        <li>Copy of Child’s Birth Certificate</li>
+        <li>Copy of Parent’s/Guardian’s Passport (if not Kenyan)</li>
+        <li>Copy of Pupil’s Pass/Visa (if not Kenyan)</li>
+        <li>Passport Photos (2 for student, 1 for each parent)</li>
+        <li>Copy of Mother’s ID/Passport + Photo</li>
+        <li>Copy of Father’s ID/Passport + Photo</li>
+        <li>Last School Report (Mandatory)</li>
+        <li>Leaving Certificate (if transferring)</li>
+        <li>NEMIS & Assessment Number (CBC)</li>
+        <li>KPSEA Results (Grade 7 & 8)</li>
+    </ul>
+
+    <h2>Application Form</h2>
+
+    <form action="https://formsubmit.co/sawaexcellent.ke@gmail.com" method="POST" enctype="multipart/form-data">
+
+        <!-- IMPORTANT SETTINGS -->
+        <input type="hidden" name="_subject" value="New Student Application - Sawa Excellent Education Centre">
+        <input type="hidden" name="_cc" value="director@sawaexcellentschool.co.ke">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_template" value="table">
+
+        <label>Parent Name</label>
+        <input type="text" name="parent_name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number</label>
+        <input type="text" name="phone" required>
+
+        <label>Student Name</label>
+        <input type="text" name="student_name" required>
+
+        <label>Upload Birth Certificate</label>
+        <input type="file" name="birth_certificate" required>
+
+        <label>Upload Parent ID</label>
+        <input type="file" name="parent_id" required>
+
+        <label>Additional Documents (optional)</label>
+        <input type="file" name="extra_docs">
+
+        <button type="submit">Submit Application</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

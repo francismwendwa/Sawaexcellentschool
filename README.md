@@ -24,7 +24,7 @@ This project serves as a flexible template for creating modern one-page school w
 - **Engaging Sections:** From the captivating hero section to the informative courses and facilities sections, every aspect of the template is meticulously crafted to captivate and inform.
 - **Student Testimonials:** Placeholder for real feedback, adding authenticity and credibility to your institution.
 - **Contact:** Easy-to-use contact section for inquiries and feedback, fostering interaction and communication with your audience.
-- **About Us:** An adaptable section for providing insight into your institution's mission, values, and commitment to excellence.
+- **About Us:** An adaptable section for providing insight into your institution's mission, values, and commitment to Excellent.
 
 ## Preview
 
@@ -68,4 +68,4 @@ Explore the various sections of the template to visualize how it can be customiz
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Contact
-Feel free to contact me at [ collincity111@gmail.com ] for any inquiries or feedback.
+Feel free to contact me at [ collincity111@gmail.com ] for any inquiries or feedback.# Sawaexcellentschool

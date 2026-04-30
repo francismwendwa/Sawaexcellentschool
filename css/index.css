@@ -2,11 +2,23 @@
    box-sizing: border-box;
    margin: 0;
    padding: 0;
+}
+
+html, body {
    overflow-x: hidden;
 }
 
 :root{
-   --overlayColor: rgba(0, 0, 0, 0.7);
+   --navyBlue: #0B1F5B;
+   --skyBlue: #38BDF8;
+   --yellow: #FACC15;
+   --white: #FFFFFF;
+   --redAccent: #DC2626;
+   --darkText: #1F2937;
+   --softText: #4B5563;
+
+   --overlayColor: rgba(11, 31, 91, 0.78);
+
    --rem2: 2rem; 
    --rem1-3: 1.3rem;
    --rem1-1: 1.1rem;
@@ -22,12 +34,32 @@ body{
 }
 
 p{
-   color: gray;
+   color: var(--softText);
 }
 
+.logo img {
+    height: 60px;   /* adjust as needed */
+    width: auto;    /* keeps proportions */
+    object-fit: contain;
+}
+
+.apply-btn {
+    background-color: #1e88e5;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.apply-btn:hover {
+    background-color: #1565c0;
+}
 
 /* Div one starts ========================== */
-.coverDiv{
+.coverDiv.hero{
    width: 100%;
    min-height: 100vh;
    display: flex;
@@ -43,7 +75,7 @@ p{
    display: flex;
    justify-content: space-between;
    align-items: center;
-   background-color: rgba(0, 0, 0, 0.7);
+   background-color: rgba(11, 31, 91, 0.9);
    padding-inline: max(5%, 50px);
    padding-top: 10px;
 }
@@ -58,7 +90,7 @@ p{
 
 .coverDiv .mainHeader .logoSec>i{
    font-size: xx-large;
-   color: red;
+   color: var(--yellow);
    overflow: hidden;
 }
 
@@ -71,11 +103,10 @@ p{
 }
 
 .coverDiv .mainHeader .navItems{
-   width: auto;
-   height: auto;
    display: flex;
    align-items: center;
-   justify-content: center;
+   gap: 20px;
+   overflow: visible;
 }
 
 .coverDiv .mainHeader .navItems>span{
@@ -92,6 +123,7 @@ p{
    text-decoration: none;
    padding: 10px 15px 10px;
    font-weight: bold;
+   display: block;
 }
 
 .coverDiv .mainHeader .navItems>span>a::after{
@@ -128,7 +160,7 @@ p{
    justify-content: center;
    align-items: center;
    min-height: calc(100vh - 80px);
-   background-color: rgba(0, 0, 0, 0.7);
+   background-color: var(--overlayColor);
    position: relative;
 }
 
@@ -175,7 +207,7 @@ p{
    margin-top: 8px;
    text-decoration: none;
    color: white;
-   border: 2px solid white;
+   border: 2px solid var(--yellow);
 }
 
 .coverDiv .mainDiv .mainSec>a::before{
@@ -249,7 +281,7 @@ p{
 }
 
 .headingSec>h1 .highlight{
-   color: red;
+   color: var(--skyBlue);
    /* background: linear-gradient(20deg, rgba(255, 0, 0, 1) , rgba(0, 0, 255, 1));
    -webkit-background-clip: text;
    color: transparent;
@@ -649,7 +681,7 @@ p{
    justify-content: center;
    align-items: center;
    flex-direction: column;
-   padding-block: 50px;
+   padding-block: 15px;
 }
 
 .divSeven>section{
@@ -662,7 +694,7 @@ p{
    justify-content: center;
    align-items: center;
    flex-wrap: wrap;
-   margin-top: 30px;
+   margin-top: 10px;
    overflow-y: hidden;
 }
 
@@ -694,3 +726,222 @@ p{
    color: blue;
 }
 /* Div Seven ends ========================== */
+
+.aboutfirstSec {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.aboutsubSec {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* space between image and text */
+    max-width: 1000px;
+}
+
+.aboutimgSec img {
+    width: 600px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Optional: make text look better */
+.aboutsubSec h3 {
+    margin-bottom: 10px;
+}
+
+.aboutsubSec p {
+    max-width: 500px;
+}
+
+@media (max-width: 768px) {
+    .aboutsubSec {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.firsttextSec p {
+    font-size: 22px; /* you can increase to 20px, 22px etc */
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 10px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* ===== TITLE ===== */
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* ===== CONTACT INFO ===== */
+.contact-info {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+/* ===== WHATSAPP BUTTON ===== */
+.whatsapp-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 18px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe5d;
+}
+
+/* ===== FORM ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #1abc9c;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+button {
+    padding: 12px;
+    background: #2c3e50;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1abc9c;
+}
+
+/* ===== MAP ===== */
+.map {
+    margin-top: 30px;
+}
+
+.map h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #2c3e50;
+    color: white;
+    margin-top: 40px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .mainHeader {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+}
+
+/* Navbar container */
+.navItems {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Normal navbar links */
+.navItems a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    display: block;
+}
+
+/* Dropdown wrapper */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* About button */
+.dropbtn {
+    cursor: pointer;
+}
+
+/* Hidden dropdown */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #0d47a1;
+    min-width: 230px;
+    z-index: 9999;
+    border-radius: 6px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    overflow: visible;
+}
+
+/* Dropdown links */
+.dropdown-content a {
+    padding: 12px 16px;
+    display: block;
+    white-space: nowrap;
+}
+
+/* Hover effects */
+.dropdown-content a:hover {
+    background-color: #910a0a; /* Gold */
+    color: #0d1b2a;            /* Dark navy for clear contrast */
+    font-weight: 600;
+}
+
+/* THIS makes hover work */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Optional navbar hover */
+.navItems a:hover,
+.dropdown:hover .dropbtn {
+    color: #f9a825;
+}
+
